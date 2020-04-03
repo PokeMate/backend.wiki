@@ -207,3 +207,17 @@ Example response:
 ```
 
 Note: `date_start` and `date_end` are unix timestamps.
+
+## Rating
+
+### Baby Rating
+
+Rate the name, image and its fit of a new Pokemon.
+
+`POST /rating/<id>`
+
+| Parameter | Type  | Required | Description                                 |
+| --------- | ----- | -------- | ------------------------------------------- |
+| `name`    | `int` | `yes`    | given name rating                           |
+| `image`   | `int` | `yes`    | given image rating                          |
+| `rating`  | `int` | `yes`    | rating for how well the name fits the image |
