@@ -8,14 +8,25 @@ This section describes the available endpoints provided by the Pokemate API.
 Authorization: Bearer <token>
 ```
 
-Overview
-===============
+## Overview
+
 - [User](#User)
-- [Pokemons](#Pokemons)
+  - [Sign-up](#sign-up)
+  - [Login](#login)
+- [Pokemons](#pokemons)
+  - [Pokedex](#pokedex)
+  - [Pokemon Details](#pokemon-details)
+
 - [Dates](#Dates)
+  - [Create Date](#create-date)
+  - [Previous Dates](#previous-dates)
+  - [Date Details](#date-details)
+
+
 
 ## User
 
+### Sign-up
 
 `POST /signup`
 
@@ -47,11 +58,15 @@ Example response:
 }
 ```
 
+### Login
+
 `POST /login`
 
 Analog to signup endpoint
 
 ## Pokemons
+
+### Pokedex
 
 `GET /pokemons?name=<name>&limit=<limit>&generations=<gen1>,<gen2>&types=<grass>,<poison>,<fire>&owned=<owned>`
 
@@ -65,7 +80,7 @@ List of pokemons which can be filtered with the follwoing parameters.
 | `types`       | `[string]` | `no`     | `[]`          | list or pokemon types                            |
 | `owned_by`    | `string`   | `no`     | `''`          | id of user to only show the pokemons a user owns |
 
-## Individual Pokemon
+### Pokemon Details
 
 `GET /pokemons/<id>`
 
@@ -104,7 +119,9 @@ Example response:
 
 ## Dates
 
-`POST /dates` :closed_lock_with_key: 
+### Create Date
+
+`POST /dates` :closed_lock_with_key:
 
 Send two pokemons on a date.
 
@@ -141,7 +158,9 @@ Example response:
 }
 ```
 
-`GET /dates?finished=<finished>&successfull=<successfull>` :closed_lock_with_key: 
+### Previous Dates
+
+`GET /dates?finished=<finished>&successfull=<successfull>` :closed_lock_with_key:
 
 Get the list of all your dates.
 
@@ -156,7 +175,9 @@ Authorization: Bearer <token>
 | `finished`    | `bool` | `no`     | `false`       | only return finished dates   |
 | `successfull` | `bool` | `no`     | `100`         | only return successful dates |
 
-`GET /date/<date_id>` :closed_lock_with_key: 
+### Date Details
+
+`GET /date/<date_id>` :closed_lock_with_key:
 
 Get the list of all your dates.
 
