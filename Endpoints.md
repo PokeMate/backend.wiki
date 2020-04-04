@@ -202,11 +202,12 @@ Example response:
   "parent2_id": 122,
   "baby_id": 373,
   "date_start": 1585930153,
-  "date_end": 1588930153
+  "date_end": 1588930153,
+  "rating_id": 2324
 }
 ```
 
-Note: `date_start` and `date_end` are unix timestamps.
+Note: `date_start` and `date_end` are unix timestamps. 
 
 ## Rating
 
@@ -221,3 +222,4 @@ Rate the name, image and its fit of a new Pokemon.
 | `name`    | `int` | `yes`    | given name rating                           |
 | `image`   | `int` | `yes`    | given image rating                          |
 | `rating`  | `int` | `yes`    | rating for how well the name fits the image |
+
