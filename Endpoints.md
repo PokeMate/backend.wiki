@@ -112,7 +112,7 @@ Example response:
   },{
      "name":"Likes lighter Pokemons.",
     "icon":"🤦🏼‍♂️"}
-  }],
+  ],
   "types": ["grass", "poison"],
   "attracted_types": ["grass", "fire"],
   "nogo_types": ["poison", "rock"],
