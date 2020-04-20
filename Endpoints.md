@@ -226,3 +226,19 @@ Rate the name, image and its fit of a new Pokemon.
 | `image`   | `int` | `yes`    | given image rating                          |
 | `rating`  | `int` | `yes`    | rating for how well the name fits the image |
 
+`GET /rating/<id>`
+
+Averages of all rating that this Pokemon has received.
+
+
+Example Response:
+
+```json
+{
+"id":1,
+"name":0.4,
+"image":0.5, 
+"rating": 0.9
+}
+```
+
