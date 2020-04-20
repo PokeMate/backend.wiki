@@ -111,7 +111,7 @@ Example response:
      "icon":"😢"
   },{
      "name":"Likes lighter Pokemons.",
-    "icon":"🤦🏼‍♂️"},
+    "icon":"🤦🏼‍♂️"}
   }],
   "types": ["grass", "poison"],
   "attracted_types": ["grass", "fire"],
