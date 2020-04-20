@@ -107,10 +107,10 @@ Example response:
   "is_legendary": true,
   "weight": 58,
   "fetishes": [{
-     "name":"Likes slimy Pokemons."
+     "name":"Likes slimy Pokemons.",
      "icon":"😢"
   },{
-     "name":"Likes lighter Pokemons."
+     "name":"Likes lighter Pokemons.",
     "icon":"🤦🏼‍♂️"},
   }],
   "types": ["grass", "poison"],
