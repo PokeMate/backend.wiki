@@ -106,7 +106,13 @@ Example response:
   "generation": 1,
   "is_legendary": true,
   "weight": 58,
-  "fetishes": ["Likes slimy Pokemons.", "Likes lighter Pokemons."],
+  "fetishes": [{
+     "name":"Likes slimy Pokemons."
+     "icon":"😢"
+  },{
+     "name":"Likes lighter Pokemons."
+    "icon":"🤦🏼‍♂️"},
+  }],
   "types": ["grass", "poison"],
   "attracted_types": ["grass", "fire"],
   "nogo_types": ["poison", "rock"],
