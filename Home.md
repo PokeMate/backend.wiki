@@ -209,8 +209,7 @@ Example response:
   "parent2_id": 122,
   "baby_id": 373,
   "date_start": 1585930153,
-  "date_end": 1588930153,
-  "rating_id": 2324
+  "date_end": 1588930153
 }
 ```
 
