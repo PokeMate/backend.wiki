@@ -203,19 +203,17 @@ Example response:
 {
   "date_id": 4,
   "successfull": false,
-  "message": "It's a match!",
-  "finished": true,
   "parent1_id": 43,
   "parent2_id": 122,
   "baby_id": 373,
   "date_start": 1585930153,
-  "date_end": 1588930153
+  "date_end": null
 }
 ```
 
 Note: 
 - `date_start` and `date_end` are unix timestamps. 
-- `message` is a random sentence from either a list of success or failure messages such as "Pikatchu was too intrusive. No match this time!"
+- return `"date_end": null` if the date is still ongoing (meaning the baby image is still being generated.)
 
 ## Rating
 
